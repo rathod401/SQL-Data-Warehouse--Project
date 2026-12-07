@@ -1,0 +1,65 @@
+-- ============================================
+-- CRM DATA IMPORT
+-- ============================================
+
+-- 1. Customer Information
+\COPY level1.crm_cust_info
+FROM 'E:/Data Analytics/SQL/DATA Analytics/Dataset/source_crm/crm_cust_info.csv'
+WITH (
+    FORMAT CSV,
+    HEADER TRUE,
+    DELIMITER ','
+);
+
+
+-- 2. Product Information
+\COPY level1.crm_prd_info
+FROM 'E:/Data Analytics/SQL/DATA Analytics/Dataset/source_crm/crm_prd_info.csv'
+WITH (
+    FORMAT CSV,
+    HEADER TRUE,
+    DELIMITER ','
+);
+
+
+-- 3. Sales Details
+\COPY level1.crm_sales_details
+FROM 'E:/Data Analytics/SQL/DATA Analytics/Dataset/source_crm/crm_sales_details.csv'
+WITH (
+    FORMAT CSV,
+    HEADER TRUE,
+    DELIMITER ','
+);
+
+-- ============================================
+-- ERP DATA IMPORT
+-- ============================================
+
+-- 4. Customer Additional Information
+\COPY level1.erp_cust_add_info
+FROM 'E:/Data Analytics/SQL/DATA Analytics/Dataset/source_erp/erp_cust_add_info.csv'
+WITH (
+    FORMAT CSV,
+    HEADER TRUE,
+    DELIMITER ','
+);
+
+
+-- 5. Location Information
+\COPY level1.erp_loc
+FROM 'E:/Data Analytics/SQL/DATA Analytics/Dataset/source_erp/erp_loc.csv'
+WITH (
+    FORMAT CSV,
+    HEADER TRUE,
+    DELIMITER ','
+);
+
+
+-- 6. Product Category Information
+\COPY level1.erp_pro_cat
+FROM 'E:/Data Analytics/SQL/DATA Analytics/Dataset/source_erp/erp_pro_cat.csv'
+WITH (
+    FORMAT CSV,
+    HEADER TRUE,
+    DELIMITER ','
+);

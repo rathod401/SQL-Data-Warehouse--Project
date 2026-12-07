@@ -1,0 +1,60 @@
+-- 1. CRM CUSTOMER INFORMATION
+CREATE TABLE level1.crm_cust_info (
+    cst_id              INT,
+    cst_key             VARCHAR(50),
+    cst_firstname       VARCHAR(50),
+    cst_lastname        VARCHAR(50),
+    cst_marital_status  VARCHAR(50),
+    cst_gndr            VARCHAR(50),
+    cst_create_date     TIMESTAMP
+);
+
+
+-- 2. CRM PRODUCT INFORMATION
+CREATE TABLE level1.crm_prd_info (
+    prd_id       INT,
+    prd_key      VARCHAR(50),
+    prd_nm       VARCHAR(50),
+    prd_cost     INT,
+    prd_line     VARCHAR(50),
+    prd_start_dt TIMESTAMP,
+    prd_end_dt   TIMESTAMP
+);
+
+
+-- 3. CRM SALES DETAILS
+CREATE TABLE level1.crm_sales_details (
+    sls_ord_num  VARCHAR(50),
+    sls_prd_key  VARCHAR(50),
+    sls_cust_id  INT,
+    sls_order_dt INT,
+    sls_ship_dt  INT,
+    sls_due_dt   INT,
+    sls_sales    INT,
+    sls_quantity INT,
+    sls_price    INT
+);
+
+
+-- 4. ERP LOCATION INFORMATION
+CREATE TABLE level1.erp_loc (
+    cid    VARCHAR(50),
+    cntry  VARCHAR(50)
+);
+
+
+-- 5. ERP CUSTOMER ADDITIONAL INFORMATION
+CREATE TABLE level1.erp_cust_add_info (
+    cid    VARCHAR(50),
+    bdate  TIMESTAMP,
+    gen    VARCHAR(50)
+);
+
+
+-- 6. ERP PRODUCT CATEGORY INFORMATION
+CREATE TABLE level1.erp_pro_cat (
+    id           VARCHAR(50),
+    cat          VARCHAR(50),
+    subcat       VARCHAR(50),
+    maintenance  VARCHAR(50)
+);

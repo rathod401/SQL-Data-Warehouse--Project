@@ -1,0 +1,26 @@
+/*
+==========================================================
+DATABASE    : DATA_WAREHOUSE
+PURPOSE     : Create schemas for the three data warehouse
+              LEVELs.
+==========================================================
+
+LEVEL 1 : Raw data
+LEVEL 2 : Cleaned and Standard data
+LEVEL 3 : Business-ready data
+==========================================================
+*/
+
+-- Database Creation
+
+
+CREATE DATABASE data_warehouse;
+
+-- Create LEVEL 1 schema
+CREATE SCHEMA IF NOT EXISTS level1;
+
+-- Create  LEVEL 2 schema
+CREATE SCHEMA IF NOT EXISTS level2;
+
+-- Create LEVEL 2 schema
+CREATE SCHEMA IF NOT EXISTS level3;
