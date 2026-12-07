@@ -117,8 +117,7 @@ This folder contains initial database configuration and environment setup script
 
 **📄 Recommended files:**
 
-| File Name | Purpose |
-|---|---|
+| File Name |       Purpose |
 | `01_create_database.sql` | Creates the Data Warehouse database. |
 | `02_create_schemas.sql` | Creates Level 1, Level 2, and Level 3 schemas. |
 | `03_verify_schemas.sql` | Verifies successful schema creation. |
@@ -154,9 +153,8 @@ Contains SQL queries used to analyze business performance and generate meaningfu
 
 The overall data processing workflow follows this sequence:
 
-| Stage | Schema | Main Activity |
-|---|---|---|
-| 📥 Source | CRM and ERP CSV files | Collect source data |
+| Stage |       Schema | Main Activity |
+| 📥 Source   | CRM and ERP CSV files | Collect source data |
 | 🥉 Level 1 | `level1` | Raw data ingestion |
 | 🥈 Level 2 | `level2` | Data cleaning and standardization |
 | 🥇 Level 3 | `level3` | Business-ready dimensional modelling |
